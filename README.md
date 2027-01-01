@@ -1,92 +1,69 @@
-# Hi, I'm Keith Gaines.
+# Hi, I'm Keith Gaines
 
-I'm a Full Stack Engineer building internal platforms and business applications with React, .NET, and SQL.
+I'm a Senior Application Engineer focused on full-stack development, backend APIs, and data-driven business applications.
 
-My background spans frontend development, backend APIs, database design, and production-style architecture. I enjoy building software that helps teams monitor operations, automate workflows, and turn data into useful information.
+My public repositories show hands-on work across React and TypeScript interfaces, .NET APIs, relational data, and deployment workflows. The projects below are portfolio and engineering case studies; they demonstrate the technologies and patterns I work with without implying that every project is a production system.
 
----
+## Core technologies
 
-## Featured Projects
+- **Frontend:** React, TypeScript, JavaScript, CSS, Next.js, Vite
+- **Backend and data:** C#, ASP.NET Core, Entity Framework Core, PostgreSQL, SQL Server
+- **Delivery:** Git, GitHub Actions, Vercel, Azure
 
-### Payments Operations Platform
+## Selected projects
 
-A production-style platform for monitoring transactions and supporting payment operations workflows.
+### PaymentsOps
 
-**Stack**
+An operations dashboard and API project for reviewing payment activity and supporting investigations.
 
-Next.js • ASP.NET Core • PostgreSQL • Azure
+**Stack:** Next.js, ASP.NET Core, PostgreSQL, Azure
 
-**Highlights**
+Built merchant, transaction, and analytics API capabilities alongside dashboard views, transaction filtering, KPI reporting, and investigation workflows.
 
-* Built APIs for merchants, transactions, and analytics
-* Designed dashboard views and investigation workflows
-* Implemented filtering and KPI reporting
-* Structured the application using production-style architecture and CI/CD practices
-
----
+[Repository](https://github.com/keithgaines/PaymentsOps)
 
 ### Photosnap Platform Modernization
 
-Modernized an existing application to improve maintainability and deployment reliability.
+An engineering case study that reshapes an existing photography application into a responsive, static product experience.
 
-**Stack**
+**Stack:** React, TypeScript, Vite, RedwoodJS legacy workspace, Vercel
 
-RedwoodJS • React • TypeScript • Vite
+The public site is built and pre-rendered as static pages, with browser-local saved stories and drafts. The repository documents deployment and build-integrity decisions, accessibility work, and the boundaries of the product scope.
 
-**Highlights**
-
-* Upgraded framework versions and tooling
-* Refactored frontend architecture and styling
-* Resolved deployment and build issues
-* Improved long-term maintainability
-
----
+[Repository](https://github.com/keithgaines/Photosnap-Platform-Modernization)
 
 ### NZ Walks API
 
-REST API demonstrating backend architecture and domain modeling.
+A REST API for managing walking regions and trails.
 
-**Stack**
+**Stack:** ASP.NET Core, C#, Entity Framework Core, SQL Server
 
-ASP.NET Core • Entity Framework Core • SQL Server
+Demonstrates resource-based endpoints, relational data modeling, layered application structure, JWT authentication, role-based authorization, filtering, sorting, and pagination.
 
-**Highlights**
-
-* Designed resource-based endpoints
-* Modeled relational data structures
-* Applied layered architecture principles
-* Implemented clean separation of concerns
-
----
+[Repository](https://github.com/keithgaines/nz-walks-api)
 
 ### Galleria
 
-Interactive gallery application focused on responsive design and user experience.
+A responsive artwork gallery and slideshow application.
 
-**Stack**
+**Stack:** React, React Router, JavaScript, CSS
 
-React • JavaScript • CSS
+Includes a masonry gallery, artwork detail pages, slideshow navigation, and a lightbox experience.
 
-**Highlights**
+[Repository](https://github.com/keithgaines/GalleriaSlideshow)
 
-* Built slideshow and lightbox functionality
-* Implemented responsive layouts
-* Focused on usability and state-driven interactions
+### Kanban With Redux
 
----
+A client-side task board demonstrating predictable frontend state management.
 
-## Currently Working On
+**Stack:** React, Redux Toolkit, JavaScript, CSS
 
-* Expanding the Payments Operations Platform with production-style workflows
-* Strengthening system design and architecture skills
-* Building projects that simulate real business applications
+Includes drag-and-drop task movement and a dark-mode preference persisted in local storage.
 
----
+[Repository](https://github.com/keithgaines/KanbanWithRedux)
 
 ## Connect
 
-🌐 Portfolio
-**https://keithresume.vercel.app**
-
-💼 LinkedIn
-**https://www.linkedin.com/in/keithgaines**
+- [Portfolio](https://keithresume.vercel.app)
+- [LinkedIn](https://www.linkedin.com/in/keithgaines)
+- [GitHub](https://github.com/keithgaines)
