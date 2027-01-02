@@ -32,7 +32,7 @@ The public site is built and pre-rendered as static pages, with browser-local sa
 
 [Repository](https://github.com/keithgaines/Photosnap-Platform-Modernization) · [Live demo](https://photosnapchallenge.vercel.app/)
 
-### StreamerOps
+### StreamerOps MVP
 
 A privacy-first weekly stream scheduler and simulated Discord announcement preview.
 
